@@ -1,0 +1,7 @@
+measure_id,material_system_multiplier_low,material_system_multiplier_mid,material_system_multiplier_high,notes
+loft_insulation,1.1,1.2,1.4,membranes/fixings/waste/contractor margin
+cavity_wall_insulation,1.2,1.4,1.7,vents/drilling/making-good/waste/margin
+solid_wall_insulation,6,7.5,9.5,full EWI/IWI system: mesh/render/fixings/scaffold/waste/margin
+double_glazing,1.1,1.2,1.4,trims/sealants/waste/margin (material component uplift)
+heat_pump,1.8,2.3,2.9,cylinder/controls/pipework/electrical ancillaries/waste/margin
+floor_insulation,1.2,1.4,1.7,Fixings/waste/margin for floor insulation systems

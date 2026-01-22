@@ -1,0 +1,11 @@
+assumption_id,measure_id,base_quantity_basis,multiplier,value_unit,applies_to_property_type,notes
+A001,loft_insulation,floor_area_sqm,1,sqm,all,Loft area approx = floor area (v1)
+A002,cavity_wall_insulation,external_wall_area_sqm,1,sqm_wall,"house,bungalow",Cavity insulation driven by exposed external wall area proxy (v2)
+A003,cavity_wall_insulation,external_wall_area_sqm,1,sqm_wall,flat,Flats use external wall proxy (lower via envelope factor)
+A004,solid_wall_insulation,external_wall_area_sqm,1,sqm_wall,"house,bungalow",Solid wall insulation driven by exposed external wall area proxy (v2)
+A005,solid_wall_insulation,external_wall_area_sqm,1,sqm_wall,flat,Flats use external wall proxy (lower via envelope factor)
+A006,double_glazing,floor_area_sqm,0.05,window,all,Windows approx = floor_area * 0.05 (120sqm -> ~6 windows) (v1)
+A007,heat_pump,fixed_count,1,system,all,One ASHP system
+A008,floor_insulation,floor_area_sqm,1,sqm,"house,bungalow",Generic floor insulation v1 (assume floor area)
+A010,floor_insulation,floor_area_sqm,1,sqm,"house,flat",Assume floor insulation area ≈ floor area (V1 conservative proxy)
+A011,cavity_wall_insulation,external_wall_area_sqm,1,sqm_wall,"house,flat",External wall proxy used for cavity insulation (V1)

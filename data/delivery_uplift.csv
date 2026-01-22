@@ -1,0 +1,6 @@
+gap,delivery_uplift_low,delivery_uplift_mid,delivery_uplift_high,notes
+1,0.15,0.25,0.35,"Minor retrofit, limited coordination"
+2,0.15,0.25,0.35,Moderate retrofit scope
+3,0.2,0.3,0.4,"Deep retrofit (E → B), PAS2035 overhead"
+4,0.2,0.3,0.4,"Very deep retrofit, access & sequencing risk"
+5,0.2,0.3,0.4,"Extreme retrofit, conservative planning uplift"
